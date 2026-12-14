@@ -1,0 +1,25 @@
+# Ignore local credentials and copies even if renamed.
+*.yaml
+*.yml
+!codex-proxy.example.yaml
+*.env
+.env*
+*.local
+*.key
+*.pem
+*.pfx
+*.bak
+*.zip
+*.7z
+*.log*
+*.db*
+*.sqlite*
+*.exe
+*.dll
+*.pdb
+*.lnk
+/core/
+/bin/
+/obj/
+/.vs/
+/.vscode/
